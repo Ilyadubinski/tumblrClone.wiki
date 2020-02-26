@@ -1,5 +1,5 @@
 # State Shape 
-
+```Javascript
 {
   entities: {
     posts: {
@@ -74,3 +74,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
