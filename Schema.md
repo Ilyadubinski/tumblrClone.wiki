@@ -1,6 +1,6 @@
 # Database Schema 
 
-## users
+## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Posts
+## `Posts`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -28,7 +28,7 @@
 * author_id references users
 * index on author_id
 
-## Likes 
+## `Likes` 
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -44,7 +44,7 @@
 
 // We don't need a separate index for post_id or user_id because the first index adds it for us.
 
-## Follows
+## `Follows`
 ### Joins Table on Users 
 
 | column name  | data type | details               |
