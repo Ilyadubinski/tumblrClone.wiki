@@ -25,8 +25,8 @@ tumblrClone(to be renamed) is a social media application that allows users to ef
 * Have lists that display all users that are being followed and another displaying all users that are following any given user. 
 
 ### Likes 
-* Logged in users can 'like' chirps
-* The like count is displayed for each chirp
+* Logged in users can 'like' posts
+* The like count is displayed for each post
 
 ### Search Users
 * Users can search for other users through text to see that user's profile
