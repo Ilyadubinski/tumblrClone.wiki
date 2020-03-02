@@ -1,33 +1,41 @@
-# MVP List
+# 1.Hosting on Heroku
 
 
-### New account creation, login, and guest/demo login
+# 2.New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating posts & likes)
+* Users can't use certain features without logging in (liking, posting etc)
 
-### Feed
-* User can scroll through a main feed
-* The main feed will contain seeded posts made by seeded users
-* The posts will include tags and links
-
-### Posts
+# 3.Posts
 * Logged in users can create posts
-* Users can view a list posts
-* Logged in users can edit existing posts
+* Posts can be text, image, quote, link, or chat
+* Logged in users can edit their posts
+* Posts have hashtags
 
-### Follows
-* Allow user to uni-directionally follow each other (i.e. one user can another user without being followed back)
-* Have lists that display all users that are being followed and another displaying all users that are following any given user. 
+# 4.Follows
+* Users can follow other users.
+* Users can follow hashtags.
+* Users can view a list of the users/tags they are following.
+* Users can view a list of users that follow them.
+* Users can unfollow users/tags they are following. 
 
-### Likes 
-* Logged in users can 'like' posts
-* The like count is displayed for each post
+# 5.Dashboard
+* Users have a dashboard to display posts.
+* Dashboard displays user's own posts.
+* Dashboard displays posts from users/hashtags the user follows.
+* Dashboard displays 'trending' posts.
 
-### Search Users
-* Users can search for other users through text to see that user's profile
+# 6.Likes 
+* Users can like posts. 
+* Each post displays a list of notes, which lists each user that has liked the post.
+* Users can browse the posts they've previously liked. 
 
-### Bonus
+# 7.Production README
+
+
+### Bonus:
 * Reblog
-* User show page (blog)
+* Video and audio posts
+* Post searching by author/content/hashtag
+* Comments
 
