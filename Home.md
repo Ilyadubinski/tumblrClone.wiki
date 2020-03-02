@@ -6,7 +6,7 @@ Wander is a social media application that allows users to effortlessly share and
 
 * [MVP List](https://github.com/Ilyadubinski/tumblrClone/wiki/MVP-List)
 * [Schema](https://github.com/Ilyadubinski/tumblrClone/wiki/Schema)
-* [Sample State] (https://github.com/Ilyadubinski/tumblrClone/wiki/Sample-State) 
+* [Sample State](https://github.com/Ilyadubinski/tumblrClone/wiki/Sample-State) 
 * Frontend routes and components 
 * Backend routes 
   
