@@ -1,1 +1,3 @@
-Frontend routes and components
+Our components are organized as follows:
+.* `Root`
+..* `App`
