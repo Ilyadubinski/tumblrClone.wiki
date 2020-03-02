@@ -35,6 +35,17 @@
 * `poster_id` references `users`
 * `parent_post_id` references `posts`
 
+## `Tags` 
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| tag         | string    | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* Index on `tag, unique: true`
+
 ## `Post_Tags` 
 
 | column name | data type | details                        |
