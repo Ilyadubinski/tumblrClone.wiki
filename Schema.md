@@ -21,40 +21,72 @@
 
 ## `Posts`
 
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary key          |
+| author_id      | integer   | not null, indexed, foreign key |
+| user_id        | integer   | not null, foreign key          |
+| content        | text      | not null                       |
+| type           | string    | not null                       |
+| parent_post_id | integer   | permit null, foreign key       |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
+
+* `poster_id` references `users`
+* `parent_post_id` references `posts`
+
+## `Post_Tags` 
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| body        | string    | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-* author_id references users
-* index on author_id
-
-## `Likes` 
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
 | post_id     | integer   | not null, indexed, foreign key |
+| tag_id      | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* user_id references users
-* post_id references posts
-* index on [:post_id, :user_id], unique: true
+* `post_id` references `posts`
+* `tag_id` references `tags`
+* Index on `[post_id, tag_id], unique: true`
 
-// We don't need a separate index for post_id or user_id because the first index adds it for us.
+
+## `Likes`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| post_id     | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `post_id` references `posts`
+* `user_id` references `users`
+* Index on `[post_id, user_id], unique: true`
+
+## `Comments`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| post_id     | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `post_id` references `posts`
+* `user_id` references `users`
 
 ## `Follows`
-### Joins Table on Users 
 
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| id           | integer   | not null, primary key |
-| follower_id  | integer   | indexed, foreign key  |
-| following_id | integer   | indexed, foreign key  |
-| created_at   | datetime  | not null              |
-| updated_at   | datetime  | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| follower_id | integer   | not null, indexed, foreign key |
+| followee_id | integer   | not null, indexed, foreign key |
+| follow_type | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `follower_id` references `users`
+* `followee_id` references `users` or `tags` (polymorphic association)
