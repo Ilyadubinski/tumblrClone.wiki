@@ -2,76 +2,68 @@
 ```Javascript
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        url:'firstuser'
+        email: 'firstuser@email.com',
+        authoredPostIds: [1]
+        authoredCommentIds: [1],
+        likedPostIds: [1],
+        followerIds: [2], 
+        followingIds: [2] 
+      },
+    },
     posts: {
       1: {
         id: 1,
-        body: "what is the difference between a senator and a congressman?",
-        authorId: 11,
+        authorId: 1,
+        userId: 1, 
+        body: 'I love painting!',
+        type: 'text',
+        LikedIds: [1],
+        commentIds: [1],
       },
-      2: {
-        id: 2,
-        body: "'reverse engineer' = 'look at the solutions'",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "Why isn't there a tinder but for fighting?",
-        authorId: 11,
-      }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "Man_Who_Traps",
-        email: "lonelyboy@aol.com",        
+    Post_Tags: {
+      1: {
+        id: 7,
+        post_id: 8,
+        tag_id: 3
       },
-      25: {
-        id: 25,
-        username: "Crow_Face",
-        email: "soccerturtle93@aol.com",
-      }
-      19: {
-        id: 19,
-        username: "unidimmensional_person",
-        email: "notinteresting@aol.com",
-      }
-    },
+  },
     Likes: {
-      10: {
-        user_id: 11,
-        post_id: 1,
-      },
-      11: {
-        user_id: 25,
-        post_id: 1,
-      },
-      12: {
-        user_id: 25,
+      1: {
+        id: 2,
         post_id: 3,
+        user_id: 1
       },
-    }
+  },
+    Comments: {
+      1: {
+        id: 1,
+        post_id: 3,
+        user_id: 1
+      },
+  },
     Follows: {
-      10: {
-        follower_id: 11,
-        following_id: 25,
+      1: {
+        id: 1,
+        follower_id: 3,
+        followee_id: 1,
+        follow_type: 1,
       },
-      11: {
-        follower_id: 25,
-        following_id: 11,
-      },
-      12: {
-        follower_id: 25,
-        following_id: 19,
-      },
-    }
   },
   ui: {
-    loading: true/false
+    modal: null, 
+    nav: null, 
+    postIndex: null 
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    postForm: ["post body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { 
+    id: 1
+ }
 }
 ```
