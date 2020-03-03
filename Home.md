@@ -1,6 +1,6 @@
 # Welcome to the Wander wiki!
 
-Wander is a social media application that allows users to effortlessly share and connect with each other over anything from text and photos, to links, music, and quotes. 
+Wander is where dreamers, explorers, and wanderers congregate and connect. Keep dreaming dreamers! 
 
 Demo link : [wander](https://github.com/Ilyadubinski/tumblrClone)
 ## Wander Design Documents 
