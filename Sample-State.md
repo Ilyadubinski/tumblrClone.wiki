@@ -25,33 +25,33 @@
         commentIds: [1],
       },
     },
-    Post_Tags: {
+    postTags: {
       1: {
         id: 7,
-        post_id: 8,
-        tag_id: 3
+        postId: 8,
+        tagId: 3
       },
   },
-    Likes: {
+    likes: {
       1: {
         id: 2,
-        post_id: 3,
-        user_id: 1
+        postId: 3,
+        userId: 1
       },
   },
-    Comments: {
+    comments: {
       1: {
         id: 1,
-        post_id: 3,
-        user_id: 1
+        postId: 3,
+        userId: 1
       },
   },
-    Follows: {
+    follows: {
       1: {
         id: 1,
-        follower_id: 3,
-        followee_id: 1,
-        follow_type: 1,
+        followerId: 3,
+        followeeId: 1,
+        followType: 1,
       },
   },
   ui: {
