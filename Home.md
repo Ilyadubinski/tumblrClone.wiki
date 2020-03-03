@@ -2,7 +2,7 @@
 
 Wander is a social media application that allows users to effortlessly share and connect with each other over anything from text and photos, to links, music, and quotes. 
 
-Demo link : [go wander]
+Demo link : [wander]
 ## Wander Design Documents 
 
 * [MVP List](https://github.com/Ilyadubinski/tumblrClone/wiki/MVP-List)
