@@ -1,3 +1,6 @@
+
+Wander is a social media application that allows users to effortlessly share and connect with each other over anything from text and photos, to links, music, and quotes.
+
 # 1.Hosting on Heroku
 
 
