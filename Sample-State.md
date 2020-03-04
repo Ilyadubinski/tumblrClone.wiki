@@ -5,7 +5,7 @@
     users: {
       1: {
         id: 1,
-        url:'firstuser'
+        username:'firstuser'
         email: 'firstuser@email.com',
         authoredPostIds: [1]
         authoredCommentIds: [1],
