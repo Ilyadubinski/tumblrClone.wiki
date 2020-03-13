@@ -2,7 +2,7 @@
 
 Wander is where dreamers, explorers, and wanderers congregate and connect. Keep dreaming dreamers! 
 
-Demo link : [wander](https://github.com/Ilyadubinski/tumblrClone)
+Demo link : [Wander](https://wanderboy.herokuapp.com/#/login)
 ## Wander Design Documents 
 
 * [MVP List](https://github.com/Ilyadubinski/tumblrClone/wiki/MVP-List)
